@@ -3,7 +3,6 @@
 [![Java Version](https://img.shields.io/badge/Java-17%20%2F%2021-orange.svg?style=flat-square&logo=openjdk)](https://openjdk.org/)
 [![Spring Boot Version](https://img.shields.io/badge/Spring%20Boot-3.2.5-brightgreen.svg?style=flat-square&logo=springboot)](https://spring.io/projects/spring-boot)
 [![Build Status](https://img.shields.io/badge/Maven-Build%20Passing-blue.svg?style=flat-square&logo=apachemaven)](https://maven.apache.org/)
-[![NTT DATA Portfolio](https://img.shields.io/badge/Candidate-NTT%20DATA%20Portfolio-004B87.svg?style=flat-square&logo=accenture)](https://www.nttdata.com/)
 
 An enterprise-grade, high-performance **Employee Management System (EMS) REST API** built with **Java 17**, **Spring Boot 3.x**, **Spring Data JPA**, and **MySQL**. 
 
@@ -353,10 +352,3 @@ Triggered when querying a non-existent database resource.
 
 ---
 
-## 💼 Why this project is NTT DATA ready
-
-This backend project exemplifies professional standards highly valued in international technical consulting:
-1. **Clean Code & Strict Layering**: High cohesion and loose coupling between controller, service, repository, and mapper modules.
-2. **SOLID Alignment**: Special attention to Single Responsibility (Mappers handle mapping, Services handle transaction orchestration) and Dependency Inversion.
-3. **Defense in Depth**: Rigid validation at the presentation layer (DTO JSR-380) backed by database integrity constraints (Unique keys, Foreign keys, JPA Cascade rules).
-4. **Developer Experience (DX) Focus**: Ready-to-go H2 in-memory environment, seeded test data, complete Swagger page, and a fully structured testing suite to ensure high confidence modifications.
